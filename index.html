@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Robotics Data Validation Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PROGRESS BAR -->
+  <div class="progress-bar-container">
+    <div class="progress-bar" id="progressBar" style="width: 25%"></div>
+  </div>
+  <div class="step-label" id="stepLabel">Step 1 of 4 — Customer Intake</div>
+
+  <!-- SCREEN 1: Customer Intake Form -->
+  <div class="screen active" id="screen1">
+    <div class="card">
+      <h1>Robotics Data Validation Platform</h1>
+      <p class="subtitle">Powered by Labellerr AI · Forward Deployment Engineer Tool</p>
+
+      <div class="form-group">
+        <label for="companyName">Company Name</label>
+        <input type="text" id="companyName" placeholder="e.g. RoboCore Industries" />
+      </div>
+
+      <div class="form-group">
+        <label for="robotType">Robot Type</label>
+        <select id="robotType">
+          <option value="">Select robot type</option>
+          <option value="Arm">Arm</option>
+          <option value="Mobile">Mobile</option>
+          <option value="Drone">Drone</option>
+          <option value="Humanoid">Humanoid</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Sensor Types</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Camera" /> Camera</label>
+          <label><input type="checkbox" value="LiDAR" /> LiDAR</label>
+          <label><input type="checkbox" value="IMU" /> IMU</label>
+          <label><input type="checkbox" value="Force-Torque" /> Force-Torque</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="datasetSize">Dataset Size</label>
+        <select id="datasetSize">
+          <option value="">Select dataset size</option>
+          <option value="under1K">Under 1,000 frames</option>
+          <option value="1K-10K">1,000 – 10,000 frames</option>
+          <option value="10K+">10,000+ frames</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="contactEmail">Contact Email</label>
+        <input type="email" id="contactEmail" placeholder="engineer@company.com" />
+      </div>
+
+      <button class="btn-primary" onclick="goToScreen2()">Next → Dataset Upload</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2 placeholder -->
+  <div class="screen" id="screen2">
+    <div class="card">
+      <h1>Screen 2 — Coming on Day 2</h1>
+      <button class="btn-secondary" onclick="goToScreen1()">← Back</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
